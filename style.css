@@ -1,0 +1,115 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.a1 img{
+    height: 25px;
+}
+.a1{
+    margin: 0% 5%;
+}
+.h{
+    color: white;
+    display: flex;
+    width: 100vw;
+    height: 10vh;
+    align-items: center;
+    position: fixed;
+    background-color: rgba(0,0,0,0.7);
+    z-index: 1;
+}
+.a2 ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+}
+.a2 ul a{
+    color: white;
+    font-size: larger;
+    font-weight: 900;
+    padding: 10px;
+    border-radius: 10px;
+}
+.a2{
+    width: 40%;
+}
+.a2 ul a:hover{
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+}
+.a3{
+    margin-left: 10%;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#x1:hover{
+    box-shadow: 0px 0px 15px rgb(255, 255, 255);
+}
+.x2{
+    position:absolute;
+    width: 80vw;
+    z-index: 1;
+    color: rgb(255, 255, 255);
+    bottom: 0px;
+    left: 100px;
+}
+.z1{
+    background-color: red;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: larger;
+}
+.z1:hover{
+    background-color: white;
+    color: black;
+    scale: 1.1;
+}
+.s1{
+    color: white;
+}
+
+.s10 {
+    margin: 20px 0px;
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.s11 {
+    font-size: x-large;
+    flex-shrink: 0;
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+    border: 2px solid white;
+    display: inline-block;
+    animation: x 15s linear infinite alternate;
+}
+
+.s11:hover{
+    scale: 1.1;
+    background-color: white;
+}
+
+@keyframes x {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-900%); }
+}
+
+.s10:hover .s11 {
+    animation-play-state: paused;
+}
